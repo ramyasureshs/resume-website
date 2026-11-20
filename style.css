@@ -18,7 +18,11 @@ header {
     justify-content: space-between;
     align-items: center;
 }
-
+header h2 {
+    color: white;
+    font-size:28px;
+    font-wight:bold;
+}
 nav a {
     color: white;
     text-decoration: none;
